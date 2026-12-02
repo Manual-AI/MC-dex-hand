@@ -1,0 +1,9 @@
+Manual-Dex simulation, teleoperation and browser demo
+Copyright 2026 Manual-Dex contributors
+MC-DexHand by Manual Cognition and the MC-DexHand contributors
+https://github.com/Manual-AI/MC-dex-hand
+
+Simulation software, controller and original recordings: Apache-2.0.
+Manual-Dex hand models: CERN-OHL-P-2.0.
+Policy architecture: SuperMimic by Qiayuan Liao et al. (https://supermimic.github.io/),
+via Leor’s mc-lrl implementation, adapted from Sharpa and UniSuperMimic.
