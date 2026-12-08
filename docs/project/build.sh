@@ -9,7 +9,7 @@ mkdir -p "$site"/{bowl/media,paper,downloads}
 
 cp docs/project/paper.css docs/project/sitemap.xml "$site/"
 cp -R docs/project/media docs/project/vendor "$site/"
-cp docs/paper/mc-dex-hand-neurips2026.pdf "$site/paper/"
+cp docs/paper/mc-dex-hand-neurips2026.pdf docs/paper/mc-dex-hand-neurips2026-poster.pdf "$site/paper/"
 # Keep the displayed and downloadable citations in sync with the repository.
 python3 - "$site" <<'CITATION'
 from html import escape
