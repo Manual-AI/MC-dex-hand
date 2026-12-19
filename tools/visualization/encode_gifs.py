@@ -31,7 +31,14 @@ def encode(frames, durations, relative_path):
         if relative_path.startswith("simulation/"):
             # Large gray floors otherwise consume the palette and turn the small
             # orange object gray. Reserve colors sampled from actual vivid pixels.
-            vivid = [p for p in sheet.getdata() if max(p)-min(p) > 50 and max(p) > 90]
+            # Read pixels in scan order without copying the whole sheet into a tuple.
+            pixels = sheet.load()
+            vivid = []
+            for y in range(sheet.height):
+                for x in range(sheet.width):
+                    p = pixels[x, y]
+                    if max(p) - min(p) > 50 and max(p) > 90:
+                        vivid.append(p)
             if vivid:
                 strip = Image.new("RGB", (len(vivid), 1))
                 strip.putdata(vivid)
